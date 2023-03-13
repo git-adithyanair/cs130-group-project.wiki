@@ -41,3 +41,8 @@ In this screen, a user has the ability to create their own community that their 
 | Your Communities Screen - No Communities | Your Communities Screen - Default | Join Community | Create Community |
 |------------------------------------------|-----------------------------------|------------------------------------------|-----------------------------------|
 |![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-13 at 11 46 57](https://user-images.githubusercontent.com/67290949/224800160-0b04e038-f935-4018-9891-5168b772d667.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-13 at 11 46 15](https://user-images.githubusercontent.com/67290949/224800219-2f792c55-ce98-4704-8955-a2c4d608c98a.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-13 at 11 49 22](https://user-images.githubusercontent.com/67290949/224800935-87f63441-aa17-42a4-8891-0e7e1f81b79e.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-13 at 11 50 17](https://user-images.githubusercontent.com/67290949/224800974-df28febc-b294-40f7-a169-6379e8f336e2.png)| 
+#### Community Requests 
+Once you click on a community on the **Your Communities** screen, the **Community Requests** screen gets shown. Here, a user can: 
+1. Create a request for the community by clicking the '+' button, taking you to the request creation flow
+2. Click on requests to view **Request details** (all of the items of the request and their details) 
+3. Click on the '+' buttons on the requests to start and errand. 
