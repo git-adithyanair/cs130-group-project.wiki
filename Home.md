@@ -61,3 +61,22 @@ Request creation can be accessed through the '+' button on the top right corner 
 | Pick Store | Create Request | Create Request - Item Modal | Order Complete |
 |------------------------------------------|-----------------------------------|------------------------------------------|-----------------------------------|
 |![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 32 46](https://user-images.githubusercontent.com/67290949/225467051-5a24779c-2f4b-4ad7-8b55-face7c8fb518.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 35 34](https://user-images.githubusercontent.com/67290949/225467075-0999fa26-9ac0-42fa-8649-9c13893861ec.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 33 39](https://user-images.githubusercontent.com/67290949/225467095-7771db72-4d68-4895-8b88-0a016353c7d0.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 33 50](https://user-images.githubusercontent.com/67290949/225467117-2a5a9485-2b2d-4e2c-a45e-efa5424e4f41.png)|
+
+### Active Errand Tab 
+Once a user clicks the **Create Errand** button from the [Community Requests Screen](#community-requests), they automatically are navigated to the Active Errand Tab. You can also access the active errand bar by clicking on the tab to the right with a shopping cart icon.\
+The Active Errand Tab houses a user's active errand. Here, the user can view the requests in their errand as they shop and mark each item as found/not found. 
+#### Active Errand Screen
+This screen shows the requests in the active errand. 
+- If there is no active errand, there will be no requests shown.
+- If there is an active errand, the user can see all requests and click on requests to see item details. 
+- Once all requests are complete (each item in each request is marked with either found or not found), the user can complete their errand from this screen as well. 
+
+#### Active Request Details Screen
+This screen shows all details of the requests in your active errand. 
+- Clicking on the store will bring you to your maps app to guide you to the store. 
+- The shopper needs to mark all of their items as either found or not found in order for the request to be complete which can be done on this screen. 
+- Once all items are marked as found/not found, the store address is replaced with the user's home address so that the shopper can give the requester their items. 
+
+| Active Errand - No Errand | Active Errand | Active Errand - All Requests Complete | Active Request Details - Default | Active Request Details - All Items Found/Not Found |
+|------------------------------------------|-----------------------------------|------------------------------------------|-----------------------------------|-----------------------------------|
+|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 42 16](https://user-images.githubusercontent.com/67290949/225469601-4bd77ce8-d2df-46c4-ace9-af3e674f060d.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 48 23](https://user-images.githubusercontent.com/67290949/225469615-ebb69a62-047e-4cd8-b653-e8dc50a36be6.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 49 25](https://user-images.githubusercontent.com/67290949/225469643-14298b2b-a634-41cf-854e-184f3d5d6e7b.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 49 04](https://user-images.githubusercontent.com/67290949/225469715-141a3d2b-e1ed-42d0-ab1d-5785ad961dee.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 49 14](https://user-images.githubusercontent.com/67290949/225469737-4e622746-8ecf-4054-a330-cf3591716c38.png)|
