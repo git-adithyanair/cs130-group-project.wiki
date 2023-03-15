@@ -42,7 +42,22 @@ In this screen, a user has the ability to create their own community that their 
 |------------------------------------------|-----------------------------------|------------------------------------------|-----------------------------------|
 |![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-13 at 11 46 57](https://user-images.githubusercontent.com/67290949/224800160-0b04e038-f935-4018-9891-5168b772d667.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-13 at 11 46 15](https://user-images.githubusercontent.com/67290949/224800219-2f792c55-ce98-4704-8955-a2c4d608c98a.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-13 at 11 49 22](https://user-images.githubusercontent.com/67290949/224800935-87f63441-aa17-42a4-8891-0e7e1f81b79e.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-13 at 11 50 17](https://user-images.githubusercontent.com/67290949/224800974-df28febc-b294-40f7-a169-6379e8f336e2.png)| 
 #### Community Requests 
-Once you click on a community on the **Your Communities** screen, the **Community Requests** screen gets shown. Here, a user can: 
+Once you click on a community on the [Your Communities](#your-communities-screen) screen, the **Community Requests** screen gets shown. Here, a user can: 
 1. Create a request for the community by clicking the '+' button, taking you to the request creation flow
-2. Click on requests to view **Request details** (all of the items of the request and their details) 
-3. Click on the '+' buttons on the requests to start and errand. 
+2. Click on requests to view **Request details** screen (all of the items of the request and their details including name, quantity, quantity type, image (if any), preferred brand (if any), and extra notes (if any)) 
+3. Click on the '+' buttons on the requests to start an errand with the **Create Errand** Button. 
+
+
+| Community Requests                       | Community Requests - Create Errand       |  Request Details                         | 
+|------------------------------------------|------------------------------------------|------------------------------------------|
+| ![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-12 at 22 02 23](https://user-images.githubusercontent.com/67290949/225459376-cf5d178a-c2a8-4c01-a723-27330a6e4fff.png)| <img alt="image" src="https://user-images.githubusercontent.com/67290949/225459626-cf2409e5-caf7-4563-bd22-046b6915b24c.png">| ![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-12 at 22 13 57](https://user-images.githubusercontent.com/67290949/225459426-4d1a0134-823f-4f24-b283-9df44fc71bb8.png)|
+
+### Request Creation
+Request creation can be accessed through the '+' button on the top right corner of the [Community Requests](#community-requests) screen. The request creation flow consists of 3 screens.
+1. The **Pick Store** screen is where the user selects which store in the community they want to make their request at if they want to specify a store. 
+2. After a store is chosen, the **Create Request** screen is shown. Here, a user can click on **Add Item** to add an item to the request. This will bring up a modal where the user can specify details about their item. After the user finishes adding items, they can finish the request by clicking **Complete your Order**. 
+3. After completing the order, the **Order Complete** screen is shown. This is a confirmation that the order is completed and contains a button to direct the user back to the home screen ([Your Communities Screen](#your-communities-screen)) for the [Your Communities Tab](#your-communities-tab).
+
+| Pick Store | Create Request | Create Request - Item Modal | Order Complete |
+|------------------------------------------|-----------------------------------|------------------------------------------|-----------------------------------|
+|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 32 46](https://user-images.githubusercontent.com/67290949/225467051-5a24779c-2f4b-4ad7-8b55-face7c8fb518.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 35 34](https://user-images.githubusercontent.com/67290949/225467075-0999fa26-9ac0-42fa-8649-9c13893861ec.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 33 39](https://user-images.githubusercontent.com/67290949/225467095-7771db72-4d68-4895-8b88-0a016353c7d0.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 33 50](https://user-images.githubusercontent.com/67290949/225467117-2a5a9485-2b2d-4e2c-a45e-efa5424e4f41.png)|
