@@ -6,7 +6,7 @@ UCLA CS 130 Winter 2023
 ## Installation Process 
 ```
 git clone git@github.com:git-adithyanair/cs130-group-project.git
-cd cs130-group-project/frontend
+cd cs130-group-project/frontend/GoodGrocer
 npm install --force
 ```
 To run the frontend through expo: 
