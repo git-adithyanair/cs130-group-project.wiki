@@ -4,6 +4,7 @@ Adithya Nair (605399973), Yili Liu (205376049), Angela Hu (105401638), Bryan Luo
 UCLA CS 130 Winter 2023
 
 ## Installation Process 
+### Frontend
 ```
 git clone git@github.com:git-adithyanair/cs130-group-project.git
 cd cs130-group-project/frontend/GoodGrocer
@@ -16,6 +17,17 @@ npm start
 Then, follow the instructions in the terminal to open the app.\
 If you have a simulator installed, type in 'i' to the terminal to open the app on an iOS simulator.\
 Otherwise, download the [expo app](https://apps.apple.com/us/app/expo-go/id982107779) and scan to QR code in the simulator to run it.
+
+### Backend
+The server is already deployed at http://api.good-grocer.click and deploys every time the backend folder in this repository is updated so there is no need to manually deploy after running the frontend. However, if you want to run the server locally:\
+First Make sure docker is running, then:
+```
+cd cs130-group-project/backend
+make devup
+```
+This will start the server at `http://localhost:8080`.
+
+To quit the server, use Ctrl-C and then run `make devdown`. Running this make command ensures that docker removes the image created during the make devup. 
 
 ## User Manual
 ### Authentication Flow
