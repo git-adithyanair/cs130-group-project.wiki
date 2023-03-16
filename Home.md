@@ -3,6 +3,9 @@
 Adithya Nair (605399973), Yili Liu (205376049), Angela Hu (105401638), Bryan Luo (605303956), Roshni Rao (005394742)\
 UCLA CS 130 Winter 2023
 
+***
+
+
 ## Installation Process 
 ### Frontend
 ```
@@ -28,6 +31,13 @@ make devup
 This will start the server at `http://localhost:8080`.
 
 To quit the server, use Ctrl-C and then run `make devdown`. Running this make command ensures that docker removes the image created during the make devup. 
+
+
+
+
+
+***
+
 
 ## User Manual
 ### Authentication Flow
