@@ -80,3 +80,15 @@ This screen shows all details of the requests in your active errand.
 | Active Errand - No Errand | Active Errand | Active Errand - All Requests Complete | Active Request Details - Default | Active Request Details - All Items Found/Not Found |
 |------------------------------------------|-----------------------------------|------------------------------------------|-----------------------------------|-----------------------------------|
 |![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 42 16](https://user-images.githubusercontent.com/67290949/225469601-4bd77ce8-d2df-46c4-ace9-af3e674f060d.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 48 23](https://user-images.githubusercontent.com/67290949/225469615-ebb69a62-047e-4cd8-b653-e8dc50a36be6.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 49 25](https://user-images.githubusercontent.com/67290949/225469643-14298b2b-a634-41cf-854e-184f3d5d6e7b.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 49 04](https://user-images.githubusercontent.com/67290949/225469715-141a3d2b-e1ed-42d0-ab1d-5785ad961dee.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 49 14](https://user-images.githubusercontent.com/67290949/225469737-4e622746-8ecf-4054-a330-cf3591716c38.png)|
+
+### User Profile Tab
+Here, the user can edit details about themselves, view their current/past requests, [join](#join-community)/[create](#create-community) a community, or sign out. The sign out button takes the user to the [Landing Screen](#authentication-flow). 
+
+#### My Requests Screen
+All of a user's requests are shown in this screen, separated by tab into pending, in progress, and complete. Clicking on a request also shows the [Request Details](#community-requests) screen. 
+
+#### Change Address, Change Name, Change Profile Picture 
+In these screens, a user can edit their personal information that is shown to others on the app. 
+| User Profile | My Requests | Change Address | Change Name | Change Profile Picture |
+|------------------------------------------|-----------------------------------|------------------------------------------|-----------------------------------|-----------------------------------|
+|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 58 17](https://user-images.githubusercontent.com/67290949/225474205-540f12da-f2a2-4a77-b15a-2bf8e8de8d82.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 17 01 42](https://user-images.githubusercontent.com/67290949/225474316-cf2e09df-ad91-4318-8069-7ef42f2b662d.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 58 50](https://user-images.githubusercontent.com/67290949/225474264-6678aa41-cd11-48a9-9ef3-bf6b52cc3427.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 59 11](https://user-images.githubusercontent.com/67290949/225474430-6df2bb84-e26b-40ec-9d41-d57669de7c9e.png)|![Simulator Screen Shot - iPhone 14 Pro Max - 2023-03-15 at 16 59 20](https://user-images.githubusercontent.com/67290949/225474530-aea7fab5-6362-4acd-8558-f825b11a56c3.png)| 
