@@ -19,7 +19,10 @@ npm start
 ```
 Then, follow the instructions in the terminal to open the app.\
 If you have a simulator installed, type in 'i' to the terminal to open the app on an iOS simulator.\
-Otherwise, download the [expo app](https://apps.apple.com/us/app/expo-go/id982107779) and scan to QR code in the simulator to run it.\
+Otherwise, download the [expo app](https://apps.apple.com/us/app/expo-go/id982107779) and scan to QR code in the simulator to run it.
+\
+
+\
 _Note:_ The app was built and tested for the iOS platform so it may not perform the same on Android. It is recommended to only run the frontend on an iOS operating system. 
 
 ### Backend (optional)
