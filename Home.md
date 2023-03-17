@@ -27,7 +27,7 @@ _Note:_ The app was built and tested for the iOS platform so it may not perform 
 
 ### Backend (optional)
 The server is already deployed at http://api.good-grocer.click and deploys every time the backend folder in this repository is updated on the main branch so there is no need to manually deploy after running the frontend. However, if you want to run the server locally:\
-**Prerequisites:**
+**Prerequisites:**\
 Have Docker installed and running
 
 **Then:**
