@@ -37,8 +37,12 @@ make devup
 ```
 This will start the server at `http://localhost:8080`.
 
-To quit the server, use Ctrl-C and then run `make devdown`. Running this make command ensures that docker removes the image created during the make devup. 
-
+To quit the server: 
+```
+^C
+make devdown
+```
+Running this make command ensures that docker removes the image created during the make devup. 
 
 
 
